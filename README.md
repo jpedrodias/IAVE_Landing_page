@@ -47,11 +47,11 @@ Fazer download dos ficheiros executáveis do site official e colocar na pasta `f
 
 
 ```bash
-wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.12/Provas+IAVE-0.0.12.exe
+wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.16/Provas+IAVE-0.0.16.exe
 
-wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.12/Provas+IAVE-0.0.12.AppImage
+wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.16/Provas+IAVE-0.0.16.AppImage
 
-wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.12/Provas+IAVE-0.0.12.dmg
+wget -P flaskapp/download https://assets.iave.pt/production/apps/intuitivo-app/v0.0.16/Provas+IAVE-0.0.16.dmg
 
 ```
 
