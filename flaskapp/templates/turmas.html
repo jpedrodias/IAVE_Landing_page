@@ -1,1 +1,138 @@
 
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Turmas</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .turmas-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .turma-box {
+            text-align: center;
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .turma-box:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .turma-box h2 {
+            color: #2c3e50;
+            font-size: 1.6em;
+            margin: 0 0 20px 0;
+        }
+
+        .turma-link {
+            display: inline-block;
+            background-color: #419bb4;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 1em;
+            transition: background-color 0.2s;
+        }
+
+        .turma-link:hover {
+            background-color: #317b91;
+        }
+
+        @media (max-width: 500px) {
+            .turmas-container {
+                grid-template-columns: 1fr;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Selecionar Turma</h1>
+
+    <div class="turmas-container">
+
+        <div class="turma-box">
+            <h2>Turma 9A</h2>
+            <a class="turma-link"
+               href="https://intuitivo.pt/86ME3C"
+               target="_blank">
+                Aceder
+            </a>
+        </div>
+
+        <div class="turma-box">
+            <h2>Turma 9B</h2>
+            <a class="turma-link"
+               href="https://intuitivo.pt/86ME3C"
+               target="_blank">
+                Aceder
+            </a>
+        </div>
+
+        <div class="turma-box">
+            <h2>Turma 9C</h2>
+            <a class="turma-link"
+               href="https://intuitivo.pt/86ME3C"
+               target="_blank">
+                Aceder
+            </a>
+        </div>
+
+        <div class="turma-box">
+            <h2>Turma 9D</h2>
+            <a class="turma-link"
+               href="https://intuitivo.pt/86ME3C"
+               target="_blank">
+                Aceder
+            </a>
+        </div>
+
+        <div class="turma-box">
+            <h2>Turma 9E</h2>
+            <a class="turma-link"
+               href="https://intuitivo.pt/86ME3C"
+               target="_blank">
+                Aceder
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
