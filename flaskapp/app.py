@@ -271,6 +271,12 @@ def view_records_stats():
     return render_template('view_stats.html', title='Estatisticas', stats=stats)
 #end def view_records_stats
 
+@app.route('/turmas/')
+def turmas():
+    return render_template('turmas.html')
+    
+
+
 
 if __name__ == '__main__':
     with app.app_context():
